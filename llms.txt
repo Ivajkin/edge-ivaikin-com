@@ -1,0 +1,24 @@
+# Edge — Official Ecosystem Hub (edge.ivaikin.com)
+
+> Canonical directory and entity hub for the Edge software & AI ecosystem founded by Timothy Ivaikin. Connects enterprise engineering, AI-native products, verified credentials, and founder publications into a single structured knowledge graph.
+
+## Core Ecosystem Properties
+
+- [Edge — Enterprise Systems & Case Studies (EN/RU/ZH/AR)](https://edgeivaikin.com/): Flagship company website, 146 documented digital & enterprise delivery cases (2011–2026), capabilities deck, partner terms, and direct engagement.
+- [Edge Case Studies Portfolio](https://edgeivaikin.com/cases/): 146 verified software, CRM, AI, fintech, and platform delivery cases with industry filters.
+- [EdgeFocus — AI-Native Workspace & MCP Platform](https://landing.edgefocus.ru/): Proprietary software platform unifying goals, projects, tasks, commercial pipelines, and AI agents via Model Context Protocol (MCP). Live app at [edgefocus.ru](https://edgefocus.ru/) and insights blog at [blog.edgefocus.ru](https://blog.edgefocus.ru/).
+- [Timothy Ivaikin — Founder Site & Essays](https://ivaikin.com/): Founder articles, books, press coverage, and [verified credentials, software IP & awards](https://ivaikin.com/credentials/) (3 Rospatent software registrations, MSc with Honors, HBS Online CORe, GSEA 2025 VIP Jury).
+- [Executive Bio & Keynote Speaker Kit](https://cv.ivaikin.com/): Concise executive biography, leadership track record, and speaking topics.
+- [Board Advisory Profile](https://board.ivaikin.com/): Independent technology & AI governance advisory profile.
+- [Edge GitHub Organization](https://github.com/Edge-Ivaikin-Group): Public case studies and ecosystem repositories.
+
+## Language Versions of This Hub
+
+- [English Hub](https://edge.ivaikin.com/)
+- [Русская версия (RU)](https://edge.ivaikin.com/ru/)
+
+## Contact
+
+- Email: hello@edgeivaikin.com
+- Telegram: https://t.me/TimothyIvaikin
+- Calendar: https://calendar.app.google/4aFN841D87V6or7q9
